@@ -1,0 +1,153 @@
+=====================================================
+     RELATÓRIO DE ANÁLISE DE QUALIDADE
+=====================================================
+
+Data: 03/12/2026
+Responsável: Pablo Ribeiro
+Curso: Engenharia de Qualidade de Software - EBAC
+
+-----------------------------------------------------
+1. PRODUTO ANALISADO
+-----------------------------------------------------
+Produto: Aliança de casamento
+Material: Ouro 18k (gravação 750)
+Marca/Joalheria: Rose & Co (Shopping Piracicaba)
+Tempo de uso: 4 anos
+Frequência de uso: Diária. Retirada 6x por semana para
+a prática de crossfit e kung fu.
+
+-----------------------------------------------------
+2. OBJETIVO
+-----------------------------------------------------
+Avaliar a qualidade da minha aliança de casamento após
+4 anos de uso diário, analisando matéria-prima,
+acabamento, durabilidade, usabilidade e design.
+
+-----------------------------------------------------
+3. COMO FOI AVALIADO
+-----------------------------------------------------
+Análise baseada no uso diário ao longo de 4 anos e em
+inspeção visual do estado atual da peça.
+
+-----------------------------------------------------
+4. ANÁLISE
+-----------------------------------------------------
+Notas de 1 (péssimo) a 5 (excelente)
+
+4.1 Matéria-prima
+- Ouro 18k (750), ou seja, 75% de ouro. Material nobre
+  e valorizado.
+- Avaliação: material de alta qualidade, adequado para
+  uma peça de uso permanente. O ouro 18k é relativamente
+  macio, o que o deixa sujeito a marcas com o uso.
+- Nota: 5
+
+4.2 Acabamento
+- Cor dourada, formato fino.
+- Após 4 anos, perdeu um pouco do brilho original e
+  apresenta alguns amassados.
+- Avaliação: o acabamento original era bom, mas o
+  desgaste visual é perceptível com o tempo.
+- Possível causa dos amassados: contato com objetos e
+  impactos no dia a dia.
+- Nota: 3
+
+4.3 Durabilidade
+- Previsão de vida útil: ( ) Curto  ( ) Médio  (X) Longo prazo
+- Justificativa: mesmo após 4 anos de uso diário, segue
+  intacta, sem quebrar, deformar de forma grave ou perder
+  a função.
+- Desgaste observado: perda de brilho e pequenos amassados.
+- Fator que ajuda na conservação: retirar a aliança
+  antes dos treinos de crossfit e kung fu (6x por
+  semana) a protege de impactos e atrito.
+- Nota: 4
+
+4.4 Usabilidade / Experiência do usuário
+- Uso diário, com retirada 6x por semana para treinos.
+- Fácil de colocar e de tirar.
+- Fica firme no dedo durante o uso, sem sensação de
+  folga.
+- Conforto no dia a dia: confortável.
+- Dificuldades encontradas: nenhuma.
+- Avaliação: tamanho bem ajustado, que permite a retirada
+  frequente sem perder a segurança no uso. Cumpre o
+  objetivo para o qual foi criada.
+- Nota: 5
+
+4.5 Design
+- Cor dourada, formato fino, visual discreto.
+- Avaliação: design simples e elegante, adequado ao uso
+  diário.
+- Nota: 4
+
+4.6 Outros aspectos
+- Valor sentimental: alto.
+- Custo x benefício: excelente.
+- Garantia (Rose & Co): garantia vitalícia padrão. Permite
+  solicitar polimento na loja sempre que desejar e cobre
+  danos não causados pelo usuário (por exemplo, se a peça
+  partir ao meio sem motivo aparente).
+
+-----------------------------------------------------
+5. RESUMO
+-----------------------------------------------------
+Dimensão            | Nota | Status
+Matéria-prima       |  5   | Aprovado
+Acabamento          |  3   | Aprovado com ressalvas
+Durabilidade        |  4   | Aprovado
+Usabilidade         |  5   | Aprovado
+Design              |  4   | Aprovado
+Média geral:        4,2
+
+-----------------------------------------------------
+6. PONTOS FORTES
+-----------------------------------------------------
+- Ouro 18k (750), material de alta qualidade
+- Resistiu a 4 anos de uso diário e segue intacta
+- Fácil de colocar e tirar, mas firme no dedo
+- Design simples e fino
+- Cumpre totalmente a função para a qual foi feita
+- Custo-benefício excelente
+- Garantia vitalícia com direito a polimento sempre que
+  desejado
+- Alto valor sentimental
+
+-----------------------------------------------------
+7. PONTOS FRACOS
+-----------------------------------------------------
+- Perda parcial do brilho com o tempo
+- Pequenos amassados causados pelo uso
+
+-----------------------------------------------------
+8. RECOMENDAÇÕES DE MELHORIA
+-----------------------------------------------------
+- Solicitar polimento na Rose & Co para recuperar o
+  brilho, aproveitando a garantia vitalícia
+- Consultar a loja sobre a possibilidade de corrigir os
+  amassados
+- Fazer manutenção periódica (ex.: uma vez por ano)
+- Continuar retirando a aliança nos treinos
+- Para futuros modelos: considerar uma liga mais
+  resistente ou um acabamento que proteja melhor contra
+  marcas
+
+-----------------------------------------------------
+9. CONCLUSÃO
+-----------------------------------------------------
+A aliança apresenta boa qualidade geral. Após 4 anos de
+uso diário, o desgaste é apenas estético (brilho e
+amassados) e a peça segue íntegra e funcional. Com uma
+manutenção simples, pode recuperar boa parte da aparência
+original e durar por muitos anos.
+
+Considerando o custo-benefício excelente, a garantia
+vitalícia e o alto valor sentimental, recomendo o produto.
+
+-----------------------------------------------------
+10. EVIDÊNCIAS
+-----------------------------------------------------
+Fotos da aliança (brilho e amassados) disponíveis na
+pasta "evidencias" deste repositório.
+
+=====================================================
